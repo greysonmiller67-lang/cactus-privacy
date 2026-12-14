@@ -43,7 +43,7 @@
 <p>We do not have access to your voice recordings or to the clips you share.</p>
 
 <h3>1.2 Information collected automatically (advertising)</h3>
-<p>The App shows banner, full-screen (interstitial) and app-open advertisements served by Google AdMob, and rewarded videos that you can choose to watch to unlock extra voices for the day. To deliver and measure ads, AdMob and Google may automatically collect:</p>
+<p>The App shows banner, full-screen (interstitial) and app-open advertisements served by Google AdMob, and rewarded videos that you can choose to watch to unlock extra voices for the day. If you buy <strong>Remove ads</strong> (Section 1.4), the App shows no ads of any kind and does not start Google’s ads software. To deliver and measure ads, AdMob and Google may automatically collect:</p>
 <ul>
   <li>A device advertising identifier (e.g., Android Advertising ID).</li>
   <li>Approximate location derived from your IP address.</li>
@@ -57,6 +57,9 @@
 <h3>1.3 Ratings</h3>
 <p>After you have used the Talking feature a few times, the App may ask Google Play to show its rating window. That window is provided by Google Play, not by us. If you leave a rating or review, it is handled by Google Play under Google’s privacy policy and appears publicly on Google Play as any other review does.</p>
 
+<h3>1.4 Purchases (Remove ads)</h3>
+<p>The App offers one optional in-app purchase, <strong>Remove ads</strong>, which removes all ads and unlocks every voice. Payment is handled entirely by Google Play: we never see your card or other payment details, your name or your email address. The App only asks Google Play whether the Google account on your device owns this purchase, and remembers the answer on your device so the App stays ad-free. It asks again each time you open the App, and when you tap <strong>Restore purchase</strong>. Google Play processes the purchase under Google’s privacy policy.</p>
+
 <h2>2. Permissions We Request</h2>
 <p>On Android these appear as declared permissions:</p>
 <ul>
@@ -64,6 +67,7 @@
   <li><strong>INTERNET, ACCESS_NETWORK_STATE</strong> — required by Google AdMob to load and display advertisements.</li>
   <li><strong>AD_ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>) — lets Google’s ads software read the device advertising identifier.</li>
   <li><strong>ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS</strong> — let Google’s ads software use Android’s Privacy Sandbox advertising features where your device supports them.</li>
+  <li><strong>BILLING</strong> (com.android.vending.BILLING) — lets the App offer the optional Remove ads purchase through Google Play.</li>
   <li><strong>WAKE_LOCK, FOREGROUND_SERVICE</strong> — used by Google’s ads software to finish short ad-related background tasks. The App itself has no background features.</li>
 </ul>
 <p>You can revoke the microphone permission at any time in your device Settings. The Talking feature will stop working, but the rest of the App will continue to function.</p>
@@ -74,21 +78,23 @@
 
 <h2>4. Advertising Choices and Consent</h2>
 <p>For users in the European Economic Area, the United Kingdom, and Switzerland, the App uses Google’s User Messaging Platform (UMP) to present a consent form when the App starts, before any ads are requested. Through that form you can choose whether your information may be used for personalized ads.</p>
-<p>If you are shown this form, an <strong>“Ad privacy”</strong> button appears on the App’s main screen so you can review or change your choice at any time.</p>
-<p>Where US state privacy laws apply (for example, in California), no form is shown when the App starts. Instead, the <strong>“Ad privacy”</strong> button appears on the App’s main screen; through it you can choose <strong>“Don’t sell or share my data”</strong> to opt out of the sale or sharing of your personal information for targeted advertising, and change that choice at any time. You can also use the device settings below or contact us.</p>
+<p>If you are shown this form, an <strong>“Ad privacy”</strong> option appears in the App’s menu (the <strong>⋮</strong> button on the main screen) so you can review or change your choice at any time.</p>
+<p>Where US state privacy laws apply (for example, in California), no form is shown when the App starts. Instead, the <strong>“Ad privacy”</strong> option appears in the App’s menu (the <strong>⋮</strong> button); through it you can choose <strong>“Don’t sell or share my data”</strong> to opt out of the sale or sharing of your personal information for targeted advertising, and change that choice at any time. You can also use the device settings below or contact us.</p>
+<p>If you have bought Remove ads, the App requests no ads, so no consent form is shown and the Ad privacy option is not needed.</p>
 <p>You can also reset or opt out of personalized advertising at the device level:</p>
 <ul>
   <li>Android: Settings → Google → Ads → “Delete advertising ID” (on older versions, “Opt out of Ads Personalization”).</li>
 </ul>
 
 <h2>5. Data Sharing</h2>
-<p>We do not sell or rent any information. The only third party that receives information from your use of the App is Google (AdMob, and Google Play for the rating window), and only for the purposes described in Sections 1.2 and 1.3. A clip you share goes only to the app you pick (Section 1.1); we are not part of that transfer.</p>
+<p>We do not sell or rent any information. The only third party that receives information from your use of the App is Google (AdMob, and Google Play for the rating window and the Remove ads purchase), and only for the purposes described in Sections 1.2, 1.3 and 1.4. A clip you share goes only to the app you pick (Section 1.1); we are not part of that transfer.</p>
 
 <h2>6. Data Retention</h2>
 <ul>
   <li><strong>Voice recordings:</strong> kept in the App’s memory on your device only, replaced with each new recording and gone when the App is closed.</li>
   <li><strong>A shared clip:</strong> the one audio file made when you tap Share, kept in the App’s private temporary storage until your next share; removed when you uninstall the App.</li>
   <li><strong>Your voice choice and unlocked voices:</strong> stored on your device. An unlocked voice lasts until midnight. If Android backup is turned on, Android may include these settings in your device backup.</li>
+  <li><strong>Remove ads:</strong> whether you own it is stored on your device and checked again with Google Play each time you open the App. The purchase record itself is kept by Google Play with your Google account.</li>
   <li><strong>Your ad-consent choice:</strong> stored on your device by Google’s consent software. If Android backup is turned on, Android may include this setting in your device backup.</li>
   <li><strong>Advertising data:</strong> retained by Google according to its own retention policies.</li>
 </ul>
